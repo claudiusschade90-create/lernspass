@@ -1092,6 +1092,7 @@
     const KEY_PIN           = "lernapp_eltern_pin";
     const KEY_MIGRIERT_V2   = "lernapp_migriert_v2";
     const KEY_MIGRIERT_V3   = "lernapp_migriert_v3";
+    const KEY_MIGRIERT_V4   = "lernapp_migriert_v4";
     const KEY_ALT           = "lernapp_fortschritt";
     const keyProfilDaten    = (id) => `lernapp_profil_${id}`;
     const keyLernwoerter    = (id) => `lernapp_lernwoerter_${id}`;
@@ -1122,6 +1123,16 @@
     ];
     const konfessionLabel = (id) => (KONFESSIONEN.find((k) => k.id === id) || {}).name || "—";
     const konfessionEmoji = (id) => (KONFESSIONEN.find((k) => k.id === id) || {}).emoji || "";
+
+    // ============================================================================
+    // KLASSENSTUFEN
+    // ============================================================================
+    const KLASSEN = [
+      { id: 2, name: "2. Klasse", kurz: "Kl. 2", emoji: "🌱", farbe: "from-amber-400 to-orange-500" },
+      { id: 3, name: "3. Klasse", kurz: "Kl. 3", emoji: "🌳", farbe: "from-emerald-400 to-emerald-600" },
+    ];
+    const klasseLabel = (id) => (KLASSEN.find((k) => k.id === id) || {}).name || "—";
+    const klasseEmoji = (id) => (KLASSEN.find((k) => k.id === id) || {}).emoji || "";
 
     // ============================================================================
     // THEMENFELDER (Top-Level pro Fach — Phase B kann erweitern/aufteilen)
@@ -1630,6 +1641,8 @@
       const [altRichtige, setAltRichtige] = useState(0);
       const [konfessionsModal, setKonfessionsModal] = useState(false);
       const [konfessionsModalNurAuswahl, setKonfessionsModalNurAuswahl] = useState(false);
+      const [klasseModal, setKlasseModal] = useState(false);
+      const [klasseModalProfilId, setKlasseModalProfilId] = useState(null);
 
       // Initialer Lade-Vorgang
       useEffect(() => {
@@ -1660,6 +1673,18 @@
           Storage.set(KEY_MIGRIERT_V3, "1");
         }
 
+        // Migration v4: Klasse-Feld in alte Profile einbauen (null = noch nicht gewaehlt)
+        const migriertV4 = Storage.get(KEY_MIGRIERT_V4);
+        if (!migriertV4) {
+          let veraendert = false;
+          vorhandene = vorhandene.map((p) => {
+            if (typeof p.klasse === "undefined") { veraendert = true; return { ...p, klasse: null }; }
+            return p;
+          });
+          if (veraendert) speichereProfile(vorhandene);
+          Storage.set(KEY_MIGRIERT_V4, "1");
+        }
+
         let aktiv = Storage.get(KEY_AKTIV);
         if (!aktiv || !vorhandene.find((p) => p.id === aktiv)) {
           aktiv = vorhandene[0].id;
@@ -1673,6 +1698,13 @@
         setAktivDaten(daten);
         setLernwoerter(ladeLernwoerter(aktiv));
         setGeladen(true);
+
+        // Wenn aktives Profil noch keine Klasse hat: Klasse-Auswahl-Modal oeffnen
+        const aktivesProfilInit = vorhandene.find((p) => p.id === aktiv);
+        if (aktivesProfilInit && aktivesProfilInit.klasse == null) {
+          setKlasseModalProfilId(aktiv);
+          setKlasseModal(true);
+        }
       }, []);
 
       useEffect(() => {
@@ -1680,9 +1712,9 @@
         speichereProfilDaten(aktivId, aktivDaten);
       }, [aktivDaten, aktivId, geladen]);
 
-      const profilAnlegen = (name, emoji, konfession, sterneStart = 0, richtigeStart = 0) => {
+      const profilAnlegen = (name, emoji, konfession, klasse, sterneStart = 0, richtigeStart = 0) => {
         const id = neueProfilId();
-        const neuesProfil = { id, name, emoji, konfession: konfession || null };
+        const neuesProfil = { id, name, emoji, konfession: konfession || null, klasse: klasse || null };
         const neuListe = [...profile, neuesProfil];
         setProfile(neuListe);
         speichereProfile(neuListe);
@@ -1695,12 +1727,13 @@
         return id;
       };
 
-      const migrationAbschliessen = (name, emoji, konfession, mitAltDaten) => {
-        profilAnlegen(name, emoji, konfession,
+      const migrationAbschliessen = (name, emoji, konfession, klasse, mitAltDaten) => {
+        profilAnlegen(name, emoji, konfession, klasse,
           mitAltDaten ? altSterne : 0,
           mitAltDaten ? altRichtige : 0);
         Storage.set(KEY_MIGRIERT_V2, "1");
         Storage.set(KEY_MIGRIERT_V3, "1");
+        Storage.set(KEY_MIGRIERT_V4, "1");
         Storage.del(KEY_ALT);
         setMigrationsModal(false);
       };
@@ -1739,6 +1772,15 @@
         speichereProfile(neuListe);
         setKonfessionsModal(false);
         setKonfessionsModalNurAuswahl(false);
+      };
+
+      const setzeKlasse = (klasseId) => {
+        const profilId = klasseModalProfilId || aktivId;
+        const neuListe = profile.map((p) => p.id === profilId ? { ...p, klasse: klasseId } : p);
+        setProfile(neuListe);
+        speichereProfile(neuListe);
+        setKlasseModal(false);
+        setKlasseModalProfilId(null);
       };
 
       const antwortVerarbeiten = (frageId, istRichtig) => {
@@ -1818,6 +1860,7 @@
               <ThemenfeldPickerScreen
                 fach={screen.replace("fach_", "")}
                 konfession={aktivesProfil?.konfession}
+                klasse={aktivesProfil?.klasse}
                 fragenStatus={aktivDaten.fragenStatus || {}}
                 lernwoerter={lernwoerter}
                 onZurueck={() => setScreen("home")}
@@ -1841,6 +1884,7 @@
               fragenStatus={aktivDaten.fragenStatus || {}}
               lernwoerter={lernwoerter}
               konfession={aktivesProfil?.konfession}
+              klasse={aktivesProfil?.klasse}
               onZurueck={() => setScreen("home")}/>}
 
             {screen === "eltern" && <ElternScreen
@@ -1850,6 +1894,7 @@
               onProfileVerwalten={() => setScreen("eltern_profile")}
               onPinAendern={() => setScreen("eltern_pin")}
               onKonfession={() => { setKonfessionsModalNurAuswahl(false); setKonfessionsModal(true); }}
+              onKlasse={() => { setKlasseModalProfilId(aktivId); setKlasseModal(true); }}
               onReset={resetProfil}/>}
             {screen === "eltern_lernwoerter" && <LernwoerterScreen
               profilId={aktivId} woerter={lernwoerter}
@@ -1857,7 +1902,7 @@
               onZurueck={() => setScreen("eltern")}/>}
             {screen === "eltern_profile" && <ProfileVerwaltenScreen
               profile={profile} aktivId={aktivId}
-              onNeu={(name, emoji, konfession) => profilAnlegen(name, emoji, konfession)}
+              onNeu={(name, emoji, konfession, klasse) => profilAnlegen(name, emoji, konfession, klasse)}
               onLoeschen={profilLoeschen}
               onZurueck={() => setScreen("eltern")}/>}
             {screen === "eltern_pin" && <PinAendernScreen
@@ -1878,6 +1923,10 @@
             onSpaeter={() => { setKonfessionsModal(false); setKonfessionsModalNurAuswahl(false); }}
             onAbbruch={() => { setKonfessionsModal(false); setKonfessionsModalNurAuswahl(false); }}/>}
 
+          {klasseModal && <KlasseModal
+            aktiv={profile.find((p) => p.id === (klasseModalProfilId || aktivId))?.klasse}
+            onWaehlen={setzeKlasse}/>}
+
           {pinModus && <PinDialog
             modus={pinModus}
             onErfolg={pinErfolgreich}
@@ -1894,9 +1943,11 @@
       const [name, setName] = useState("");
       const [emoji, setEmoji] = useState(PROFIL_EMOJIS[0]);
       const [konfession, setKonfession] = useState(null);
+      const [klasse, setKlasse] = useState(2);
       const hatAltDaten = altSterne > 0 || altRichtige > 0;
-      const weiter = () => name.trim() && setPhase("konfession");
-      const fertig = () => onFertig(name.trim(), emoji, konfession, hatAltDaten);
+      const weiter = () => name.trim() && setPhase("klasse");
+      const weiterZuKonfession = () => setPhase("konfession");
+      const fertig = () => onFertig(name.trim(), emoji, konfession, klasse, hatAltDaten);
       return (
         <div className="min-h-screen bg-gradient-to-br from-amber-50 via-orange-50 to-rose-50 flex items-center justify-center p-4">
           <div className="bg-white rounded-3xl p-6 md:p-8 shadow-2xl border-4 border-amber-200 max-w-md w-full" style={{ animation: "fadeIn 0.4s ease-out" }}>
@@ -1928,6 +1979,27 @@
               )}
               <button onClick={weiter} disabled={!name.trim()}
                 className="w-full mt-6 bg-gradient-to-r from-amber-400 to-orange-500 text-white rounded-2xl py-4 text-xl font-bold shadow-lg active:scale-[0.98] transition-all disabled:opacity-50 disabled:cursor-not-allowed">
+                Weiter →
+              </button>
+            </>}
+            {phase === "klasse" && <>
+              <div className="text-center">
+                <div className="text-5xl mb-2">🎒</div>
+                <h1 className="text-2xl font-extrabold text-amber-900">In welcher Klasse bist du?</h1>
+                <p className="text-amber-700 mt-2 text-sm">Damit zeigen wir dir die passenden Aufgaben.</p>
+              </div>
+              <div className="mt-5 space-y-3">
+                {KLASSEN.map((k) => (
+                  <button key={k.id} onClick={() => { setKlasse(k.id); soundKlick(); }}
+                    className={`w-full bg-gradient-to-br ${k.farbe} text-white rounded-3xl p-5 shadow-lg active:scale-[0.97] transition-all border-4 ${klasse === k.id ? "border-amber-400 ring-4 ring-amber-300" : "border-white"} flex items-center gap-4`}>
+                    <span className="text-5xl">{k.emoji}</span>
+                    <span className="font-extrabold text-2xl flex-1 text-left">{k.name}</span>
+                    {klasse === k.id && <IconCheck className="w-7 h-7"/>}
+                  </button>
+                ))}
+              </div>
+              <button onClick={weiterZuKonfession}
+                className="w-full mt-5 bg-gradient-to-r from-amber-400 to-orange-500 text-white rounded-2xl py-4 text-xl font-bold shadow-lg active:scale-[0.98] transition-all">
                 Weiter →
               </button>
             </>}
@@ -2006,6 +2078,39 @@
     }
 
     // ============================================================================
+    // KLASSE-MODAL (Pflicht beim ersten Oeffnen nach Update bzw. im Eltern-Modus)
+    // ============================================================================
+    function KlasseModal({ aktiv, onWaehlen }) {
+      return (
+        <div className="fixed inset-0 bg-black/60 z-50 flex items-center justify-center p-4">
+          <div className="bg-white rounded-3xl p-6 shadow-2xl max-w-md w-full border-4 border-amber-200"
+               style={{ animation: "fadeIn 0.2s ease-out" }}>
+            <div className="text-center">
+              <div className="text-5xl mb-2">🎒</div>
+              <h3 className="text-2xl font-extrabold text-amber-900">In welcher Klasse bist du?</h3>
+              <p className="text-amber-700 mt-2 text-sm">
+                Damit zeigen wir dir die Aufgaben, die zu deinem Schuljahr passen.
+              </p>
+            </div>
+            <div className="mt-5 space-y-3">
+              {KLASSEN.map((k) => (
+                <button key={k.id} onClick={() => { soundKlick(); onWaehlen(k.id); }}
+                  className={`w-full bg-gradient-to-br ${k.farbe} text-white rounded-3xl p-5 shadow-lg hover:shadow-2xl active:scale-[0.97] transition-all border-4 ${aktiv === k.id ? "border-amber-400 ring-4 ring-amber-300" : "border-white"} flex items-center gap-4`}>
+                  <span className="text-5xl">{k.emoji}</span>
+                  <span className="font-extrabold text-2xl flex-1 text-left">{k.name}</span>
+                  {aktiv === k.id && <IconCheck className="w-7 h-7"/>}
+                </button>
+              ))}
+            </div>
+            <p className="text-xs text-amber-600 text-center mt-4 italic">
+              Du kannst die Klasse im Eltern-Modus jederzeit ändern.
+            </p>
+          </div>
+        </div>
+      );
+    }
+
+    // ============================================================================
     // HOME-SCREEN
     // ============================================================================
     function HomeScreen({ aktivesProfil, sterne, richtigeGesamt, fragenStatus, lernwoerter, onFach, onGarten, onStatistik, onProfilMenu, onEltern }) {
@@ -2035,6 +2140,11 @@
               className="bg-white rounded-full pl-2 pr-4 py-2 shadow-md hover:shadow-lg active:scale-95 transition-all flex items-center gap-2 border-2 border-amber-200">
               <span className="text-3xl">{aktivesProfil?.emoji}</span>
               <span className="font-bold text-amber-900">{aktivesProfil?.name}</span>
+              {aktivesProfil?.klasse && (
+                <span className="text-xs font-bold text-emerald-700 bg-emerald-100 rounded-full px-2 py-0.5" title={klasseLabel(aktivesProfil.klasse)}>
+                  Kl. {aktivesProfil.klasse}
+                </span>
+              )}
               {aktivesProfil?.konfession && (
                 <span className="text-lg" title={konfessionLabel(aktivesProfil.konfession)}>
                   {konfessionEmoji(aktivesProfil.konfession)}
@@ -2170,15 +2280,17 @@
     // ============================================================================
     // THEMENFELD-PICKER (Ebene 2)
     // ============================================================================
-    function ThemenfeldPickerScreen({ fach, konfession, fragenStatus, lernwoerter, onZurueck, onThemenfeld }) {
+    function ThemenfeldPickerScreen({ fach, konfession, klasse, fragenStatus, lernwoerter, onZurueck, onThemenfeld }) {
       const titelMap = { mathe: "Mathe", deutsch: "Deutsch", hsu: "HSU", religion: "Religion" };
+      const aktKlasse = klasse || 2;
       const themenfelder = useMemo(() => {
         return THEMENFELDER.filter((t) => {
           if (t.fach !== fach) return false;
+          if ((t.klasse ?? 2) !== aktKlasse) return false;
           if (fach === "religion") return t.konfession === konfession;
           return true;
         });
-      }, [fach, konfession]);
+      }, [fach, konfession, aktKlasse]);
       return (
         <div className="space-y-5">
           <div className="flex items-center justify-between">
@@ -2471,8 +2583,11 @@
     // ============================================================================
     // STATISTIK-SCREEN — mit Box-Verteilung
     // ============================================================================
-    function StatistikScreen({ fragenStatus, lernwoerter, konfession, onZurueck }) {
-      const themenfelder = useMemo(() => THEMENFELDER.filter((t) => t.fach !== "religion" || t.konfession === konfession), [konfession]);
+    function StatistikScreen({ fragenStatus, lernwoerter, konfession, klasse, onZurueck }) {
+      const themenfelder = useMemo(() => THEMENFELDER.filter((t) => {
+        if ((t.klasse ?? 2) !== (klasse || 2)) return false;
+        return t.fach !== "religion" || t.konfession === konfession;
+      }), [konfession, klasse]);
       const gruppen = useMemo(() => {
         const out = {};
         themenfelder.forEach((tf) => {
@@ -2566,7 +2681,7 @@
     // ============================================================================
     // ELTERN-SCREEN
     // ============================================================================
-    function ElternScreen({ aktivProfil, onZurueck, onLernwoerter, onProfileVerwalten, onPinAendern, onKonfession, onReset }) {
+    function ElternScreen({ aktivProfil, onZurueck, onLernwoerter, onProfileVerwalten, onPinAendern, onKonfession, onKlasse, onReset }) {
       return (
         <div className="space-y-5">
           <div className="flex items-center justify-between">
@@ -2578,9 +2693,12 @@
           </div>
           <div className="bg-amber-50 rounded-2xl p-4 border-2 border-amber-200 text-center text-sm text-amber-800">
             Aktives Profil: <span className="font-bold">{aktivProfil?.emoji} {aktivProfil?.name}</span>
+            {aktivProfil?.klasse && <span> · {klasseLabel(aktivProfil.klasse)}</span>}
             {aktivProfil?.konfession && <span> · {konfessionLabel(aktivProfil.konfession)}</span>}
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <ElternKarte titel="Klassenstufe" beschreibung={aktivProfil?.klasse ? klasseLabel(aktivProfil.klasse) : "nicht gesetzt"}
+              icon={<span className="text-3xl">🎒</span>} farbe="from-emerald-400 to-emerald-600" onClick={onKlasse}/>
             <ElternKarte titel="Lernwörter pflegen" beschreibung="Wörter aus dem Schulheft eintragen"
               icon={<IconBook className="w-8 h-8"/>} farbe="from-rose-400 to-rose-600" onClick={onLernwoerter}/>
             <ElternKarte titel="Profile verwalten" beschreibung="Neue Profile anlegen oder löschen"
@@ -2694,11 +2812,12 @@
       const [neuName, setNeuName] = useState("");
       const [neuEmoji, setNeuEmoji] = useState(PROFIL_EMOJIS[0]);
       const [neuKonfession, setNeuKonfession] = useState(null);
+      const [neuKlasse, setNeuKlasse] = useState(2);
 
       const anlegen = () => {
         if (!neuName.trim()) return;
-        onNeu(neuName.trim(), neuEmoji, neuKonfession);
-        setNeuName(""); setNeuKonfession(null);
+        onNeu(neuName.trim(), neuEmoji, neuKonfession, neuKlasse);
+        setNeuName(""); setNeuKonfession(null); setNeuKlasse(2);
       };
 
       return (
@@ -2722,7 +2841,11 @@
                         {p.name}
                         {p.id === aktivId && <span className="bg-amber-200 text-amber-800 text-xs font-bold rounded-full px-2 py-0.5">aktiv</span>}
                       </div>
-                      {p.konfession && <div className="text-xs text-slate-600">{konfessionLabel(p.konfession)}</div>}
+                      <div className="text-xs text-slate-600">
+                        {p.klasse && <span>{klasseLabel(p.klasse)}</span>}
+                        {p.klasse && p.konfession && <span> · </span>}
+                        {p.konfession && <span>{konfessionLabel(p.konfession)}</span>}
+                      </div>
                     </div>
                   </div>
                   {profile.length > 1 && (
@@ -2747,6 +2870,17 @@
                   <button key={e} onClick={() => { setNeuEmoji(e); soundKlick(); }}
                     className={`text-2xl p-2 rounded-2xl transition-all ${neuEmoji === e ? "bg-emerald-300 scale-110 ring-4 ring-emerald-500" : "bg-emerald-50 hover:bg-emerald-100"}`}>
                     {e}
+                  </button>
+                ))}
+              </div>
+            </div>
+            <div>
+              <p className="text-sm text-emerald-700 mb-2 font-semibold">Klassenstufe:</p>
+              <div className="grid grid-cols-2 gap-2">
+                {KLASSEN.map((k) => (
+                  <button key={k.id} onClick={() => { setNeuKlasse(k.id); soundKlick(); }}
+                    className={`p-3 rounded-2xl text-base font-bold transition-all flex items-center justify-center gap-2 ${neuKlasse === k.id ? "bg-emerald-200 ring-2 ring-emerald-500 text-emerald-900" : "bg-emerald-50 hover:bg-emerald-100 text-emerald-700"}`}>
+                    <span className="text-2xl">{k.emoji}</span> {k.kurz}
                   </button>
                 ))}
               </div>
