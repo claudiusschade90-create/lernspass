@@ -1,0 +1,1030 @@
+{
+  "fach": "hsu",
+  "klasse": 3,
+  "quelle": "Thema Wald, Lernziele nach Schulunterlagen; Fragen und Zeichnungen eigenständig erstellt, 2026-12-29",
+  "themenfelder": [
+    {
+      "id": "hsu_wald_baeume_k3",
+      "fach": "hsu",
+      "klasse": 3,
+      "name": "Laubwald und Nadelwald",
+      "beschreibung": "Bäume, Zapfen, Blätter und der Wald im Jahreslauf",
+      "emoji": "🌳",
+      "farbe": "from-emerald-400 to-emerald-600"
+    },
+    {
+      "id": "hsu_wald_pilze_k3",
+      "fach": "hsu",
+      "klasse": 3,
+      "name": "Pilze im Wald",
+      "beschreibung": "Hut, Stiel, Pilzfäden und wie Pilz und Baum sich helfen",
+      "emoji": "🍄",
+      "farbe": "from-emerald-400 to-emerald-600"
+    },
+    {
+      "id": "hsu_wald_winter_k3",
+      "fach": "hsu",
+      "klasse": 3,
+      "name": "Der Wald im Winter",
+      "beschreibung": "Winterschlaf, Winterruhe, Winterstarre und Verstecke",
+      "emoji": "❄️",
+      "farbe": "from-emerald-400 to-emerald-600"
+    },
+    {
+      "id": "hsu_wald_nutzen_k3",
+      "fach": "hsu",
+      "klasse": 3,
+      "name": "Wir brauchen den Wald",
+      "beschreibung": "Was der Wald für Menschen, Tiere und Pflanzen tut",
+      "emoji": "🌲",
+      "farbe": "from-emerald-400 to-emerald-600"
+    }
+  ],
+  "fragen": {
+    "hsu3_wald_baeume_01": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Wie heißt der rot markierte Teil des Baumes?",
+      "optionen": [
+        "Stamm",
+        "Wurzel",
+        "Rinde",
+        "Krone"
+      ],
+      "antwort": "Krone",
+      "hinweis": "Die Krone ist oben. Sie besteht aus Ästen, Zweigen und Blättern.",
+      "visualisierung": {
+        "typ": "baum",
+        "teil": "krone"
+      }
+    },
+    "hsu3_wald_baeume_02": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Wie heißt der rot markierte Teil des Baumes?",
+      "optionen": [
+        "Krone",
+        "Wurzel",
+        "Stamm",
+        "Zweig"
+      ],
+      "antwort": "Stamm",
+      "hinweis": "Der Stamm trägt die Krone und leitet Wasser nach oben.",
+      "visualisierung": {
+        "typ": "baum",
+        "teil": "stamm"
+      }
+    },
+    "hsu3_wald_baeume_03": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Wie heißt der rot markierte Teil des Baumes?",
+      "optionen": [
+        "Krone",
+        "Wurzel",
+        "Stamm",
+        "Blüte"
+      ],
+      "antwort": "Wurzel",
+      "hinweis": "Die Wurzel hält den Baum fest und holt Wasser aus der Erde.",
+      "visualisierung": {
+        "typ": "baum",
+        "teil": "wurzel"
+      }
+    },
+    "hsu3_wald_baeume_04": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Welcher Baum ist ein Laubbaum?",
+      "optionen": [
+        "Buche",
+        "Fichte",
+        "Kiefer",
+        "Tanne"
+      ],
+      "antwort": "Buche",
+      "hinweis": "Die Buche hat Blätter. Fichte, Kiefer und Tanne haben Nadeln."
+    },
+    "hsu3_wald_baeume_05": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Welcher Baum ist ein Nadelbaum?",
+      "optionen": [
+        "Eiche",
+        "Ahorn",
+        "Birke",
+        "Kiefer"
+      ],
+      "antwort": "Kiefer",
+      "hinweis": "Die Kiefer hat lange Nadeln. Die anderen drei haben Blätter."
+    },
+    "hsu3_wald_baeume_06": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "In welcher Reihe stehen nur Laubbäume?",
+      "optionen": [
+        "Eiche, Fichte, Ahorn",
+        "Tanne, Birke, Buche",
+        "Eiche, Birke, Ahorn",
+        "Kiefer, Lärche, Fichte"
+      ],
+      "antwort": "Eiche, Birke, Ahorn",
+      "hinweis": "Fichte, Tanne, Kiefer und Lärche sind Nadelbäume."
+    },
+    "hsu3_wald_baeume_07": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Welcher heimische Nadelbaum wirft im Herbst seine Nadeln ab?",
+      "optionen": [
+        "Fichte",
+        "Lärche",
+        "Tanne",
+        "Kiefer"
+      ],
+      "antwort": "Lärche",
+      "hinweis": "Die Nadeln der Lärche werden im Herbst goldgelb und fallen ab."
+    },
+    "hsu3_wald_baeume_08": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Zu welchem Baum gehört dieser Zapfen? Schau, wie er am Zweig sitzt!",
+      "optionen": [
+        "Tanne",
+        "Fichte",
+        "Eiche",
+        "Birke"
+      ],
+      "antwort": "Tanne",
+      "hinweis": "Tannenzapfen stehen aufrecht auf dem Zweig, wie Kerzen.",
+      "visualisierung": {
+        "typ": "zapfen",
+        "art": "tanne"
+      }
+    },
+    "hsu3_wald_baeume_09": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Zu welchem Baum gehört dieser Zapfen? Schau, wie er am Zweig sitzt!",
+      "optionen": [
+        "Tanne",
+        "Buche",
+        "Ahorn",
+        "Fichte"
+      ],
+      "antwort": "Fichte",
+      "hinweis": "Fichtenzapfen hängen vom Zweig nach unten.",
+      "visualisierung": {
+        "typ": "zapfen",
+        "art": "fichte"
+      }
+    },
+    "hsu3_wald_baeume_10": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Welcher Baum wird auch Föhre genannt?",
+      "optionen": [
+        "Lärche",
+        "Tanne",
+        "Kiefer",
+        "Fichte"
+      ],
+      "antwort": "Kiefer",
+      "hinweis": "Kiefer und Föhre sind zwei Namen für denselben Baum."
+    },
+    "hsu3_wald_baeume_11": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Welcher Baum hat weiche Nadeln, die in Büscheln wachsen?",
+      "optionen": [
+        "Fichte",
+        "Lärche",
+        "Tanne",
+        "Eiche"
+      ],
+      "antwort": "Lärche",
+      "hinweis": "Bei der Lärche sitzen viele weiche Nadeln in kleinen Büscheln zusammen."
+    },
+    "hsu3_wald_baeume_12": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Welche Nadeln sind spitz und wachsen rund um den Zweig?",
+      "optionen": [
+        "Fichtennadeln",
+        "Lärchennadeln",
+        "Tannennadeln",
+        "Kiefernnadeln"
+      ],
+      "antwort": "Fichtennadeln",
+      "hinweis": "Merksatz: Die Fichte sticht, die Tanne nicht."
+    },
+    "hsu3_wald_baeume_13": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Was steckt in den Zapfen der Nadelbäume?",
+      "optionen": [
+        "Wasser",
+        "Knospen",
+        "Wurzeln",
+        "Samen"
+      ],
+      "antwort": "Samen",
+      "hinweis": "In den Zapfen entwickeln sich die Samen. Daraus können neue Bäume wachsen."
+    },
+    "hsu3_wald_baeume_14": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Wie kommen die Samen der Fichte zu einem neuen Platz?",
+      "optionen": [
+        "Sie rollen den Berg hinab",
+        "Sie springen aus der Erde",
+        "Sie fliegen mit dem Wind",
+        "Sie kriechen über den Boden"
+      ],
+      "antwort": "Sie fliegen mit dem Wind",
+      "hinweis": "Die Samen haben einen kleinen Flügel. Damit trägt sie der Wind davon."
+    },
+    "hsu3_wald_baeume_15": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Warum wachsen im dichten Nadelwald nur wenige Blumen am Boden?",
+      "optionen": [
+        "Es ist zu laut",
+        "Es ist zu dunkel",
+        "Es ist zu windig",
+        "Es ist zu hell"
+      ],
+      "antwort": "Es ist zu dunkel",
+      "hinweis": "Die Nadelbäume lassen das ganze Jahr nur wenig Licht auf den Boden."
+    },
+    "hsu3_wald_baeume_16": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Was wächst auch im schattigen Nadelwald gut?",
+      "optionen": [
+        "Moos und Farn",
+        "Sonnenblumen",
+        "Erdbeeren und Mais",
+        "Tulpen"
+      ],
+      "antwort": "Moos und Farn",
+      "hinweis": "Moose und Farne kommen mit wenig Licht aus."
+    },
+    "hsu3_wald_baeume_17": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Wann ist es am Boden im Laubwald am hellsten?",
+      "optionen": [
+        "Im Hochsommer",
+        "Im Frühsommer",
+        "Das ganze Jahr gleich",
+        "Im Winter und am Frühlingsanfang"
+      ],
+      "antwort": "Im Winter und am Frühlingsanfang",
+      "hinweis": "Dann tragen die Bäume keine Blätter und das Licht kommt bis zum Boden."
+    },
+    "hsu3_wald_baeume_18": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Woher nimmt der Baum im Frühling die Kraft für neue Blätter?",
+      "optionen": [
+        "Aus dem alten Laub am Zweig",
+        "Aus dem Schnee",
+        "Aus gespeicherten Nährstoffen",
+        "Aus den Vogelnestern"
+      ],
+      "antwort": "Aus gespeicherten Nährstoffen",
+      "hinweis": "Der Baum hat Nährstoffe gespeichert, zum Beispiel im Stamm."
+    },
+    "hsu3_wald_baeume_19": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Warum werfen Laubbäume im Herbst ihre Blätter ab?",
+      "optionen": [
+        "Sonst würden sie zu warm",
+        "Sonst würden sie im Winter verdursten",
+        "Sonst würden sie zu groß",
+        "Sonst würden die Vögel frieren"
+      ],
+      "antwort": "Sonst würden sie im Winter verdursten",
+      "hinweis": "Durch die Blätter verdunstet Wasser. Aus gefrorener Erde kommt aber kein neues nach."
+    },
+    "hsu3_wald_baeume_20": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Warum bekommt ein Baum bei starkem Frost kein Wasser?",
+      "optionen": [
+        "Das Wasser im Boden ist gefroren",
+        "Die Wurzeln sind abgefallen",
+        "Der Stamm ist zu dick",
+        "Es gibt im Winter keine Wolken"
+      ],
+      "antwort": "Das Wasser im Boden ist gefroren",
+      "hinweis": "Gefrorenes Wasser können die Wurzeln nicht aufnehmen."
+    },
+    "hsu3_wald_baeume_21": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Woraus wachsen im Frühling neue Blätter und Blüten?",
+      "optionen": [
+        "Aus Zapfen",
+        "Aus Wurzeln",
+        "Aus der Rinde am Boden",
+        "Aus Knospen"
+      ],
+      "antwort": "Aus Knospen",
+      "hinweis": "Die Knospen sitzen schon im Winter an den Zweigen."
+    },
+    "hsu3_wald_baeume_22": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Welche Reihenfolge stimmt beim Laubbaum?",
+      "optionen": [
+        "Knospen, buntes Laub, grüne Blätter, kahle Zweige",
+        "Buntes Laub, Knospen, grüne Blätter, kahle Zweige",
+        "Knospen, grüne Blätter, buntes Laub, kahle Zweige",
+        "Grüne Blätter, Knospen, kahle Zweige, buntes Laub"
+      ],
+      "antwort": "Knospen, grüne Blätter, buntes Laub, kahle Zweige",
+      "hinweis": "Denke an Frühling, Sommer, Herbst und Winter."
+    },
+    "hsu3_wald_baeume_23": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Was kommt beim Laubbaum als Nächstes? Die Früchte sind reif und fallen ab.",
+      "optionen": [
+        "Er bekommt Blüten",
+        "Er verliert seine Blätter",
+        "Er bekommt neue Blätter",
+        "Seine Knospen öffnen sich"
+      ],
+      "antwort": "Er verliert seine Blätter",
+      "hinweis": "Reife Früchte gibt es im Herbst. Danach wird der Baum kahl."
+    },
+    "hsu3_wald_baeume_24": {
+      "themenfeld": "hsu_wald_baeume_k3",
+      "klasse": 3,
+      "frage": "Wie wächst der Stamm einer Fichte?",
+      "optionen": [
+        "Gerade nach oben bis zur Spitze",
+        "Er teilt sich in viele dicke Äste",
+        "Er wächst am Boden entlang",
+        "Er wächst im Kreis"
+      ],
+      "antwort": "Gerade nach oben bis zur Spitze",
+      "hinweis": "Die Äste der Fichte stehen seitlich vom geraden Stamm ab."
+    },
+    "hsu3_wald_pilze_01": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Wie heißt der rot markierte Teil des Pilzes?",
+      "optionen": [
+        "Stiel",
+        "Myzel",
+        "Blatt",
+        "Hut"
+      ],
+      "antwort": "Hut",
+      "hinweis": "Der Hut sitzt oben auf dem Stiel.",
+      "visualisierung": {
+        "typ": "pilz",
+        "teil": "hut"
+      }
+    },
+    "hsu3_wald_pilze_02": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Wie heißt der rot markierte Teil des Pilzes?",
+      "optionen": [
+        "Hut",
+        "Myzel",
+        "Stiel",
+        "Stamm"
+      ],
+      "antwort": "Stiel",
+      "hinweis": "Der Stiel trägt den Hut.",
+      "visualisierung": {
+        "typ": "pilz",
+        "teil": "stiel"
+      }
+    },
+    "hsu3_wald_pilze_03": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Wie heißt das rot markierte Geflecht unter der Erde?",
+      "optionen": [
+        "Hut",
+        "Myzel",
+        "Stiel",
+        "Fruchtkörper"
+      ],
+      "antwort": "Myzel",
+      "hinweis": "Viele Pilzfäden zusammen bilden ein Geflecht. Es heißt Myzel.",
+      "visualisierung": {
+        "typ": "pilz",
+        "teil": "myzel"
+      }
+    },
+    "hsu3_wald_pilze_04": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Hut und Stiel zusammen nennt man …",
+      "optionen": [
+        "Fruchtkörper",
+        "Myzel",
+        "Wurzel",
+        "Baumkrone"
+      ],
+      "antwort": "Fruchtkörper",
+      "hinweis": "Den Fruchtkörper sehen wir über der Erde.",
+      "visualisierung": {
+        "typ": "pilz",
+        "teil": "frucht"
+      }
+    },
+    "hsu3_wald_pilze_05": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Wo wächst der größte Teil eines Waldpilzes?",
+      "optionen": [
+        "Auf dem Hut",
+        "In der Baumkrone",
+        "Im Bach",
+        "Unter der Erde"
+      ],
+      "antwort": "Unter der Erde",
+      "hinweis": "Wir sehen nur den Fruchtkörper. Das Geflecht aus Pilzfäden liegt im Boden."
+    },
+    "hsu3_wald_pilze_06": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Wie nennt man die feinen Pilzfäden mit einem Fremdwort?",
+      "optionen": [
+        "Hymnen",
+        "Knospen",
+        "Hyphen",
+        "Flechten"
+      ],
+      "antwort": "Hyphen",
+      "hinweis": "Hyphen sind die einzelnen Fäden. Viele zusammen sind das Myzel."
+    },
+    "hsu3_wald_pilze_07": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Was ist ein Myzel?",
+      "optionen": [
+        "Ein giftiger Pilzhut",
+        "Ein Geflecht aus Pilzfäden",
+        "Eine Baumwurzel",
+        "Ein Korb für Pilze"
+      ],
+      "antwort": "Ein Geflecht aus Pilzfäden",
+      "hinweis": "Viele Hyphen zusammen bilden das Myzel."
+    },
+    "hsu3_wald_pilze_08": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Was bedeutet das Wort Symbiose?",
+      "optionen": [
+        "Zwei Lebewesen helfen einander",
+        "Zwei Lebewesen kämpfen",
+        "Ein Tier hält Winterschlaf",
+        "Ein Baum verliert Blätter"
+      ],
+      "antwort": "Zwei Lebewesen helfen einander",
+      "hinweis": "Bei einer Symbiose haben beide einen Vorteil."
+    },
+    "hsu3_wald_pilze_09": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Wie heißt die Lebensgemeinschaft von Pilz und Baumwurzel?",
+      "optionen": [
+        "Myzel",
+        "Fotosynthese",
+        "Winterruhe",
+        "Mykorrhiza"
+      ],
+      "antwort": "Mykorrhiza",
+      "hinweis": "Mykorrhiza ist ein schweres Wort. Es bedeutet Pilzwurzel."
+    },
+    "hsu3_wald_pilze_10": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Was bekommt der Baum vom Pilz?",
+      "optionen": [
+        "Licht und Wärme",
+        "Blätter und Blüten",
+        "Wasser und Nährstoffe",
+        "Zucker und Honig"
+      ],
+      "antwort": "Wasser und Nährstoffe",
+      "hinweis": "Die feinen Pilzfäden nehmen Wasser und Nährstoffe besonders gut auf."
+    },
+    "hsu3_wald_pilze_11": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Was bekommt der Pilz vom Baum?",
+      "optionen": [
+        "Regen",
+        "Zucker",
+        "Nadeln",
+        "Samen"
+      ],
+      "antwort": "Zucker",
+      "hinweis": "Der Baum stellt in den Blättern Zucker her und gibt dem Pilz etwas davon ab."
+    },
+    "hsu3_wald_pilze_12": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Wo können Pilze wachsen?",
+      "optionen": [
+        "Am Boden und an Bäumen",
+        "Nur auf Steinen",
+        "Nur im Wasser",
+        "Nur auf Wiesen"
+      ],
+      "antwort": "Am Boden und an Bäumen",
+      "hinweis": "Pilze wachsen im Waldboden, an Stämmen und zwischen Moos und Laub."
+    },
+    "hsu3_wald_pilze_13": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Wann findet man im Wald besonders viele Pilze?",
+      "optionen": [
+        "Im Winter",
+        "Im Frühling",
+        "Bei großer Trockenheit",
+        "Im Herbst"
+      ],
+      "antwort": "Im Herbst",
+      "hinweis": "Im Herbst ist es oft feucht und noch mild. Das mögen viele Pilze."
+    },
+    "hsu3_wald_pilze_14": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Du findest im Wald einen Pilz. Was ist richtig?",
+      "optionen": [
+        "Ein kleines Stück probieren",
+        "Kurz daran lecken",
+        "Nur anschauen und Erwachsene fragen",
+        "Roh aufessen"
+      ],
+      "antwort": "Nur anschauen und Erwachsene fragen",
+      "hinweis": "Manche Pilze sind sehr giftig. Iss nie einen Pilz, den du selbst gefunden hast."
+    },
+    "hsu3_wald_pilze_15": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Wer kann sagen, ob ein Pilz essbar ist?",
+      "optionen": [
+        "Ein Eichhörnchen",
+        "Eine Pilzexpertin oder ein Pilzexperte",
+        "Jedes Kind",
+        "Eine Schnecke"
+      ],
+      "antwort": "Eine Pilzexpertin oder ein Pilzexperte",
+      "hinweis": "Auch wenn Tiere einen Pilz fressen, kann er für Menschen giftig sein."
+    },
+    "hsu3_wald_pilze_16": {
+      "themenfeld": "hsu_wald_pilze_k3",
+      "klasse": 3,
+      "frage": "Welcher Pilz ist lebensgefährlich giftig?",
+      "optionen": [
+        "Grüner Knollenblätterpilz",
+        "Champignon",
+        "Steinpilz",
+        "Pfifferling"
+      ],
+      "antwort": "Grüner Knollenblätterpilz",
+      "hinweis": "Der Grüne Knollenblätterpilz sieht harmlos aus, ist aber tödlich giftig."
+    },
+    "hsu3_wald_winter_01": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Was ist im Winter länger?",
+      "optionen": [
+        "Der Tag",
+        "Beide sind gleich lang",
+        "Der Nachmittag",
+        "Die Nacht"
+      ],
+      "antwort": "Die Nacht",
+      "hinweis": "Im Winter wird es früh dunkel und spät hell."
+    },
+    "hsu3_wald_winter_02": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Welche Bäume sind auch im Winter grün?",
+      "optionen": [
+        "Buchen und Eichen",
+        "Birken und Ahorne",
+        "Fichten und Tannen",
+        "Lärchen und Buchen"
+      ],
+      "antwort": "Fichten und Tannen",
+      "hinweis": "Fichten und Tannen behalten ihre Nadeln im Winter."
+    },
+    "hsu3_wald_winter_03": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Welches Tier hält Winterschlaf?",
+      "optionen": [
+        "Reh",
+        "Igel",
+        "Wildschwein",
+        "Fuchs"
+      ],
+      "antwort": "Igel",
+      "hinweis": "Der Igel schläft viele Wochen in seinem Nest aus Laub."
+    },
+    "hsu3_wald_winter_04": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Welches fliegende Tier hält Winterschlaf?",
+      "optionen": [
+        "Fledermaus",
+        "Eule",
+        "Specht",
+        "Meise"
+      ],
+      "antwort": "Fledermaus",
+      "hinweis": "Fledermäuse hängen im Winter in Höhlen oder anderen geschützten Verstecken."
+    },
+    "hsu3_wald_winter_05": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Welche Tiere halten Winterruhe?",
+      "optionen": [
+        "Frosch und Eidechse",
+        "Reh und Hase",
+        "Igel und Fledermaus",
+        "Eichhörnchen und Dachs"
+      ],
+      "antwort": "Eichhörnchen und Dachs",
+      "hinweis": "Bei der Winterruhe schlafen die Tiere viel, wachen aber öfter auf."
+    },
+    "hsu3_wald_winter_06": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Was macht ein Eichhörnchen in der Winterruhe?",
+      "optionen": [
+        "Es schläft ohne Pause bis zum Frühling",
+        "Es fliegt in den Süden",
+        "Es schläft viel und frisst zwischendurch",
+        "Es wird ganz starr"
+      ],
+      "antwort": "Es schläft viel und frisst zwischendurch",
+      "hinweis": "Das Eichhörnchen holt sich zwischendurch etwas aus seinem Vorrat."
+    },
+    "hsu3_wald_winter_07": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Welche Tiere fallen in Winterstarre?",
+      "optionen": [
+        "Rehe und Hasen",
+        "Frösche und Eidechsen",
+        "Füchse und Dachse",
+        "Eulen und Meisen"
+      ],
+      "antwort": "Frösche und Eidechsen",
+      "hinweis": "Ihr Körper wird so kalt wie die Umgebung. Sie können sich dann nicht bewegen."
+    },
+    "hsu3_wald_winter_08": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Wo verbringen viele Frösche und Kröten den Winter?",
+      "optionen": [
+        "Gut geschützt im Boden",
+        "Auf dem Schnee",
+        "Oben in den Baumkronen",
+        "In einem Vogelnest"
+      ],
+      "antwort": "Gut geschützt im Boden",
+      "hinweis": "Tief im Boden ist es nicht so kalt wie draußen."
+    },
+    "hsu3_wald_winter_09": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Welches Tier ist den ganzen Winter wach und sucht Futter?",
+      "optionen": [
+        "Igel",
+        "Fledermaus",
+        "Kröte",
+        "Reh"
+      ],
+      "antwort": "Reh",
+      "hinweis": "Rehe halten keinen Winterschlaf. Ein dichtes Winterfell wärmt sie."
+    },
+    "hsu3_wald_winter_10": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Wo wohnen Fuchs, Wildkaninchen und Waldmaus?",
+      "optionen": [
+        "In Nestern auf Bäumen",
+        "In Höhlen aus Schnee",
+        "In Höhlen unter der Erde",
+        "Im Wasser"
+      ],
+      "antwort": "In Höhlen unter der Erde",
+      "hinweis": "Alle drei haben eine Höhle in der Erde. Man nennt sie auch Bau."
+    },
+    "hsu3_wald_winter_11": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Welches Tier gräbt keinen Bau unter der Erde?",
+      "optionen": [
+        "Fuchs",
+        "Feldhase",
+        "Wildkaninchen",
+        "Waldmaus"
+      ],
+      "antwort": "Feldhase",
+      "hinweis": "Der Feldhase ruht in einer flachen Mulde. Sie heißt Sasse."
+    },
+    "hsu3_wald_winter_12": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Was sammelt die Waldmaus als Vorrat?",
+      "optionen": [
+        "Samen und Früchte",
+        "Steine und Sand",
+        "Fische und Frösche",
+        "Gras und Schnee"
+      ],
+      "antwort": "Samen und Früchte",
+      "hinweis": "Der Vorrat liegt in ihrer Höhle und hilft ihr durch den Winter."
+    },
+    "hsu3_wald_winter_13": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Warum ist ein Laubhaufen für den Igel wichtig?",
+      "optionen": [
+        "Er schmeckt ihm gut",
+        "Er macht ihn schneller",
+        "Er macht ihn nass",
+        "Er hält ihn warm und versteckt ihn"
+      ],
+      "antwort": "Er hält ihn warm und versteckt ihn",
+      "hinweis": "Laubhaufen im Herbst liegen lassen: Das hilft dem Igel."
+    },
+    "hsu3_wald_winter_14": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Warum gehen Rehe und Wildschweine im Winter gern in den Wald?",
+      "optionen": [
+        "Dort ist es immer hell",
+        "Dort gibt es keinen Winter",
+        "Dort sind sie vor Wind und Kälte geschützt",
+        "Dort schlafen sie bis zum Frühling"
+      ],
+      "antwort": "Dort sind sie vor Wind und Kälte geschützt",
+      "hinweis": "Zwischen den Bäumen weht weniger Wind als auf dem freien Feld."
+    },
+    "hsu3_wald_winter_15": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Wie verhältst du dich im Winterwald richtig?",
+      "optionen": [
+        "Laut rufen",
+        "Leise sein und auf dem Weg bleiben",
+        "Höhlen aufgraben",
+        "Rehe jagen"
+      ],
+      "antwort": "Leise sein und auf dem Weg bleiben",
+      "hinweis": "Wenn Tiere fliehen müssen, verbrauchen sie viel Kraft. Die brauchen sie im Winter."
+    },
+    "hsu3_wald_winter_16": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Bei welcher Winterform wird der Körper so kalt wie die Umgebung?",
+      "optionen": [
+        "Winterstarre",
+        "Winterruhe",
+        "Winterfell",
+        "Winterfutter"
+      ],
+      "antwort": "Winterstarre",
+      "hinweis": "In Winterstarre fallen zum Beispiel Frösche, Eidechsen und viele Insekten."
+    },
+    "hsu3_wald_winter_17": {
+      "themenfeld": "hsu_wald_winter_k3",
+      "klasse": 3,
+      "frage": "Welches Paar passt zusammen?",
+      "optionen": [
+        "Frosch – Winterruhe",
+        "Reh – Winterschlaf",
+        "Dachs – Winterstarre",
+        "Igel – Winterschlaf"
+      ],
+      "antwort": "Igel – Winterschlaf",
+      "hinweis": "Der Igel hält Winterschlaf, der Dachs Winterruhe und der Frosch Winterstarre."
+    },
+    "hsu3_wald_nutzen_01": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Eichhörnchen, Vögel und Farne leben im Wald. Der Wald ist also ein …",
+      "optionen": [
+        "Arbeitsplatz",
+        "Staubfänger",
+        "Holzlieferant",
+        "Lebensraum"
+      ],
+      "antwort": "Lebensraum",
+      "hinweis": "In einem Lebensraum finden Tiere und Pflanzen alles, was sie brauchen."
+    },
+    "hsu3_wald_nutzen_02": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Eine Försterin zählt junge Bäume. Was ist der Wald für sie?",
+      "optionen": [
+        "Ein Lärmschützer",
+        "Ein Staubfänger",
+        "Ein Arbeitsplatz",
+        "Ein Wasserspeicher"
+      ],
+      "antwort": "Ein Arbeitsplatz",
+      "hinweis": "Im Wald arbeiten zum Beispiel Försterinnen, Förster und Waldarbeiter."
+    },
+    "hsu3_wald_nutzen_03": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Eine Familie wandert und spielt im Wald. Was ist der Wald für sie?",
+      "optionen": [
+        "Ein Holzlieferant",
+        "Ein Freizeitort",
+        "Ein Bodenschützer",
+        "Ein Arbeitsplatz"
+      ],
+      "antwort": "Ein Freizeitort",
+      "hinweis": "Viele Menschen erholen sich im Wald."
+    },
+    "hsu3_wald_nutzen_04": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Aus Baumstämmen werden Bretter und Möbel. Der Wald ist ein …",
+      "optionen": [
+        "Holzlieferant",
+        "Lärmschützer",
+        "Sauerstoffspender",
+        "Freizeitort"
+      ],
+      "antwort": "Holzlieferant",
+      "hinweis": "Holz brauchen wir für Möbel, Häuser, Papier und zum Heizen."
+    },
+    "hsu3_wald_nutzen_05": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Welches Gas zum Atmen geben Bäume ab?",
+      "optionen": [
+        "Rauch",
+        "Staub",
+        "Nebel",
+        "Sauerstoff"
+      ],
+      "antwort": "Sauerstoff",
+      "hinweis": "Grüne Blätter stellen bei Licht Sauerstoff her. Darum heißt der Wald Sauerstoffspender."
+    },
+    "hsu3_wald_nutzen_06": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Baumwurzeln halten die Erde am Hang fest. Der Wald ist ein …",
+      "optionen": [
+        "Staubfänger",
+        "Freizeitort",
+        "Bodenschützer",
+        "Lärmschützer"
+      ],
+      "antwort": "Bodenschützer",
+      "hinweis": "Ohne Wurzeln kann starker Regen die Erde leicht wegspülen."
+    },
+    "hsu3_wald_nutzen_07": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Zwischen Straße und Dorf steht ein Wald. Wie hilft er dem Dorf?",
+      "optionen": [
+        "Er macht die Autos schneller",
+        "Er bremst Wind und Lärm",
+        "Er lässt es nie regnen",
+        "Er macht die Nacht hell"
+      ],
+      "antwort": "Er bremst Wind und Lärm",
+      "hinweis": "Dichte Bäume schützen vor Wind und machen es leiser."
+    },
+    "hsu3_wald_nutzen_08": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Der Waldboden saugt Regen auf wie ein Schwamm. Wofür ist das gut?",
+      "optionen": [
+        "Für sauberes Grundwasser",
+        "Für mehr Staub",
+        "Für lauteren Donner",
+        "Für weniger Bäume"
+      ],
+      "antwort": "Für sauberes Grundwasser",
+      "hinweis": "Der Waldboden speichert und reinigt das Wasser. Der Wald ist ein Wasserversorger."
+    },
+    "hsu3_wald_nutzen_09": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Was bleibt an Blättern und Nadeln hängen, sodass die Luft sauberer wird?",
+      "optionen": [
+        "Sauerstoff",
+        "Lärm",
+        "Licht",
+        "Staub"
+      ],
+      "antwort": "Staub",
+      "hinweis": "Der Wald filtert Staub aus der Luft. Darum heißt er Staubfänger."
+    },
+    "hsu3_wald_nutzen_10": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Was kann passieren, wenn an einem steilen Hang alle Bäume fehlen?",
+      "optionen": [
+        "Der Berg wird höher",
+        "Es gibt keinen Wind mehr",
+        "Der Regen spült die Erde weg",
+        "Der Boden wird zu Holz"
+      ],
+      "antwort": "Der Regen spült die Erde weg",
+      "hinweis": "Die Wurzeln fehlen dann und halten die Erde nicht mehr fest."
+    },
+    "hsu3_wald_nutzen_11": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Was wird aus Holz gemacht?",
+      "optionen": [
+        "Glas",
+        "Papier",
+        "Eisen",
+        "Plastik"
+      ],
+      "antwort": "Papier",
+      "hinweis": "Für Papier wird Holz zu Fasern zerkleinert."
+    },
+    "hsu3_wald_nutzen_12": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Was bedeutet das Wort Wasserversorger beim Wald?",
+      "optionen": [
+        "Er speichert und reinigt Wasser",
+        "Er hat viele Schwimmbäder",
+        "Er macht das Meer salzig",
+        "Er lässt Flüsse gefrieren"
+      ],
+      "antwort": "Er speichert und reinigt Wasser",
+      "hinweis": "Regen sickert durch den Waldboden und wird dabei sauber."
+    },
+    "hsu3_wald_nutzen_13": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Warum stehen um junge Bäume oft Zäune?",
+      "optionen": [
+        "Damit sie nicht weglaufen",
+        "Damit sie mehr Regen bekommen",
+        "Damit Pilze sie finden",
+        "Damit Rehe sie nicht anknabbern"
+      ],
+      "antwort": "Damit Rehe sie nicht anknabbern",
+      "hinweis": "Rehe fressen gern frische Knospen und Triebe. Der Zaun schützt die kleinen Bäume."
+    },
+    "hsu3_wald_nutzen_14": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Wie kannst du den Wald schützen?",
+      "optionen": [
+        "Zweige abbrechen",
+        "Ein Feuer anzünden",
+        "Müll wieder mitnehmen",
+        "Rinde abschälen"
+      ],
+      "antwort": "Müll wieder mitnehmen",
+      "hinweis": "Müll schadet Tieren und Pflanzen. Nimm ihn immer mit nach Hause."
+    },
+    "hsu3_wald_nutzen_15": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Ein Specht baut seine Höhle in einen Baum. Was ist der Wald für ihn?",
+      "optionen": [
+        "Ein Freizeitort",
+        "Ein Lebensraum",
+        "Ein Staubfänger",
+        "Ein Holzlieferant"
+      ],
+      "antwort": "Ein Lebensraum",
+      "hinweis": "Der Specht findet im Wald Wohnung, Schutz und Futter."
+    },
+    "hsu3_wald_nutzen_16": {
+      "themenfeld": "hsu_wald_nutzen_k3",
+      "klasse": 3,
+      "frage": "Ein Waldarbeiter sägt einen Baumstamm. Was ist der Wald für ihn?",
+      "optionen": [
+        "Ein Arbeitsplatz",
+        "Ein Freizeitort",
+        "Ein Lärmschützer",
+        "Ein Staubfänger"
+      ],
+      "antwort": "Ein Arbeitsplatz",
+      "hinweis": "Waldarbeiter verdienen im Wald ihr Geld."
+    }
+  }
+}
