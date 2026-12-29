@@ -1,4 +1,4 @@
-"""Validiert die 4 K3-JSONs und zeigt Statistiken."""
+"""Validiert die K3-JSONs und zeigt Statistiken."""
 import json
 from pathlib import Path
 
@@ -6,7 +6,7 @@ total_t = 0
 total_f = 0
 pos_counts = [0, 0, 0, 0]
 
-for fach in ["mathe", "deutsch", "hsu", "religion"]:
+for fach in ["mathe", "deutsch", "hsu", "hsu_wald", "religion", "religion_auszug"]:
     p = Path(__file__).parent / "fragen" / f"{fach}_k3.json"
     d = json.loads(p.read_text(encoding="utf-8"))
     t = len(d["themenfelder"])

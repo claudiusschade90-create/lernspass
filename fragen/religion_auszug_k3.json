@@ -1,0 +1,757 @@
+{
+  "fach": "religion",
+  "klasse": 3,
+  "quelle": "Bibel, 2. Mose (Exodus) 1-14; Lernziele nach Schulunterlagen, Fragen eigenständig formuliert, 2026-12-29",
+  "themenfelder": [
+    {
+      "id": "rel_kath_auszug_k3",
+      "fach": "religion",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "name": "Moses und der Auszug",
+      "beschreibung": "Midian, Dornbusch, zehn Plagen, Befreiung",
+      "emoji": "🔥",
+      "farbe": "from-amber-400 to-orange-500"
+    },
+    {
+      "id": "rel_ev_auszug_k3",
+      "fach": "religion",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "name": "Moses und der Auszug",
+      "beschreibung": "Midian, Dornbusch, zehn Plagen, Befreiung",
+      "emoji": "🔥",
+      "farbe": "from-violet-400 to-violet-600"
+    }
+  ],
+  "fragen": {
+    "rel3_kath_auszug_01": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Warum versteckte Moses' Mutter ihr Baby in einem Körbchen am Nil?",
+      "optionen": [
+        "Um mit ihm zu spielen",
+        "Um es zu waschen",
+        "Um Fische zu fangen",
+        "Um es vor dem Pharao zu schützen"
+      ],
+      "antwort": "Um es vor dem Pharao zu schützen",
+      "hinweis": "Der Pharao wollte den neugeborenen Jungen der Israeliten etwas antun."
+    },
+    "rel3_kath_auszug_02": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Wie lebten die Israeliten in Ägypten, als Moses groß wurde?",
+      "optionen": [
+        "Als Könige",
+        "Als Seefahrer",
+        "Als Sklaven",
+        "Als Gäste im Palast"
+      ],
+      "antwort": "Als Sklaven",
+      "hinweis": "Sie mussten für den Pharao sehr hart arbeiten."
+    },
+    "rel3_kath_auszug_03": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Was mussten die Israeliten für den Pharao tun?",
+      "optionen": [
+        "Schiffe steuern",
+        "Städte bauen",
+        "Bücher schreiben",
+        "Löwen zähmen"
+      ],
+      "antwort": "Städte bauen",
+      "hinweis": "In der Bibel heißen zwei dieser Städte Pitom und Ramses."
+    },
+    "rel3_kath_auszug_04": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Was sah Moses auf der Baustelle?",
+      "optionen": [
+        "Ein Aufseher schlug einen Israeliten",
+        "Ein Haus stürzte ein",
+        "Der Pharao half beim Bauen",
+        "Kinder spielten im Sand"
+      ],
+      "antwort": "Ein Aufseher schlug einen Israeliten",
+      "hinweis": "Moses wurde sehr wütend über das Unrecht."
+    },
+    "rel3_kath_auszug_05": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Warum floh Moses aus Ägypten?",
+      "optionen": [
+        "Er hatte sich verlaufen",
+        "Er wollte ans Meer",
+        "Er hatte keine Lust auf Schule",
+        "Er hatte einen Aufseher erschlagen"
+      ],
+      "antwort": "Er hatte einen Aufseher erschlagen",
+      "hinweis": "Moses hatte etwas Schlimmes getan und bekam große Angst."
+    },
+    "rel3_kath_auszug_06": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "In welches Land floh Moses?",
+      "optionen": [
+        "Rom",
+        "Griechenland",
+        "Midian",
+        "Babylon"
+      ],
+      "antwort": "Midian",
+      "hinweis": "Midian war für Moses ein fremdes Land."
+    },
+    "rel3_kath_auszug_07": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Wer nahm Moses in Midian auf?",
+      "optionen": [
+        "Der König David",
+        "Der Priester Jitro",
+        "Der Hirte Abel",
+        "Der Pharao"
+      ],
+      "antwort": "Der Priester Jitro",
+      "hinweis": "Moses fand bei Jitro und seinen Töchtern Zuflucht."
+    },
+    "rel3_kath_auszug_08": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Welches Wort passt zu Moses auf der Flucht?",
+      "optionen": [
+        "Verzweifelt",
+        "Fröhlich",
+        "Begeistert",
+        "Gelangweilt"
+      ],
+      "antwort": "Verzweifelt",
+      "hinweis": "Moses war allein und wusste nicht, wie es weitergeht."
+    },
+    "rel3_kath_auszug_09": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Was war an dem Dornbusch so besonders?",
+      "optionen": [
+        "Er war aus Gold",
+        "Er konnte laufen",
+        "Er wuchs im Wasser",
+        "Er brannte, aber er verbrannte nicht"
+      ],
+      "antwort": "Er brannte, aber er verbrannte nicht",
+      "hinweis": "Moses wunderte sich und ging näher heran."
+    },
+    "rel3_kath_auszug_10": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Was sollte Moses am brennenden Dornbusch ausziehen?",
+      "optionen": [
+        "Seinen Mantel",
+        "Seinen Hut",
+        "Seine Schuhe",
+        "Seinen Gürtel"
+      ],
+      "antwort": "Seine Schuhe",
+      "hinweis": "Gott sagte: Der Ort, auf dem du stehst, ist heiliger Boden."
+    },
+    "rel3_kath_auszug_11": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Was sollte Moses vom Pharao fordern?",
+      "optionen": [
+        "Gib mir deine Krone!",
+        "Lass mein Volk ziehen!",
+        "Baue uns einen Palast!",
+        "Schenke mir Gold!"
+      ],
+      "antwort": "Lass mein Volk ziehen!",
+      "hinweis": "Moses sollte die Israeliten in die Freiheit führen."
+    },
+    "rel3_kath_auszug_12": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Wie reagierte Moses zuerst auf Gottes Auftrag?",
+      "optionen": [
+        "Er zweifelte an sich",
+        "Er lachte laut",
+        "Er lief sofort los",
+        "Er schlief ein"
+      ],
+      "antwort": "Er zweifelte an sich",
+      "hinweis": "Moses fragte: Wer bin ich, dass ich zum Pharao gehen soll?"
+    },
+    "rel3_kath_auszug_13": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Was versprach Gott Moses am Dornbusch?",
+      "optionen": [
+        "Du wirst Pharao",
+        "Du wirst reich",
+        "Du musst nie mehr arbeiten",
+        "Ich bin bei dir"
+      ],
+      "antwort": "Ich bin bei dir",
+      "hinweis": "Gott machte Moses Mut. Moses musste den Weg nicht allein gehen."
+    },
+    "rel3_kath_auszug_14": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Wie viele Plagen kamen laut Bibel über Ägypten?",
+      "optionen": [
+        "Drei",
+        "Sieben",
+        "Zehn",
+        "Zwölf"
+      ],
+      "antwort": "Zehn",
+      "hinweis": "Es waren zehn Plagen. Auch die Gebote sind zehn."
+    },
+    "rel3_kath_auszug_15": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Warum kamen die Plagen über Ägypten?",
+      "optionen": [
+        "Die Israeliten wollten bleiben",
+        "Der Pharao ließ das Volk nicht gehen",
+        "Moses wollte König werden",
+        "Der Nil war zu klein"
+      ],
+      "antwort": "Der Pharao ließ das Volk nicht gehen",
+      "hinweis": "Die Plagen sollten den Pharao umstimmen."
+    },
+    "rel3_kath_auszug_16": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Was geschah bei der ersten Plage mit dem Wasser im Nil?",
+      "optionen": [
+        "Es wurde zu Blut",
+        "Es wurde zu Eis",
+        "Es wurde zu Milch",
+        "Es wurde zu Sand"
+      ],
+      "antwort": "Es wurde zu Blut",
+      "hinweis": "Niemand konnte das Wasser mehr trinken."
+    },
+    "rel3_kath_auszug_17": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Welche Tiere kamen bei einer Plage aus dem Nil und hüpften überall herum?",
+      "optionen": [
+        "Hasen",
+        "Heuschrecken",
+        "Mäuse",
+        "Frösche"
+      ],
+      "antwort": "Frösche",
+      "hinweis": "Die Frösche kamen sogar in die Häuser."
+    },
+    "rel3_kath_auszug_18": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Welche Tiere fraßen bei einer Plage alle Pflanzen auf?",
+      "optionen": [
+        "Frösche",
+        "Stechmücken",
+        "Heuschrecken",
+        "Kamele"
+      ],
+      "antwort": "Heuschrecken",
+      "hinweis": "Ein großer Schwarm Heuschrecken fraß die Felder leer."
+    },
+    "rel3_kath_auszug_19": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Was gehört NICHT zu den zehn Plagen?",
+      "optionen": [
+        "Hagel",
+        "Ein Erdbeben",
+        "Finsternis",
+        "Stechmücken"
+      ],
+      "antwort": "Ein Erdbeben",
+      "hinweis": "Hagel, Finsternis und Stechmücken gehören zu den zehn Plagen."
+    },
+    "rel3_kath_auszug_20": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Was passierte bei der Plage Finsternis?",
+      "optionen": [
+        "Es war drei Tage lang dunkel",
+        "Es regnete drei Tage lang",
+        "Alle Lampen gingen an",
+        "Es wurde sehr heiß"
+      ],
+      "antwort": "Es war drei Tage lang dunkel",
+      "hinweis": "Finsternis ist ein anderes Wort für tiefe Dunkelheit."
+    },
+    "rel3_kath_auszug_21": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Nach welcher Plage ließ der Pharao die Israeliten ziehen?",
+      "optionen": [
+        "Nach der ersten",
+        "Nach der dritten",
+        "Nach der siebten",
+        "Nach der zehnten"
+      ],
+      "antwort": "Nach der zehnten",
+      "hinweis": "Bei der zehnten Plage starb auch der älteste Sohn des Pharaos."
+    },
+    "rel3_kath_auszug_22": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Womit bestrichen die Israeliten ihre Türpfosten?",
+      "optionen": [
+        "Mit roter Farbe",
+        "Mit Honig",
+        "Mit dem Blut eines Lammes",
+        "Mit Schlamm vom Nil"
+      ],
+      "antwort": "Mit dem Blut eines Lammes",
+      "hinweis": "Das Zeichen an der Tür sollte die Familien schützen."
+    },
+    "rel3_kath_auszug_23": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Was bedeutete das Zeichen an den Türen der Israeliten?",
+      "optionen": [
+        "Hier wohnt der Pharao",
+        "Dieses Haus wird verschont",
+        "Hier gibt es Brot",
+        "Dieses Haus ist leer"
+      ],
+      "antwort": "Dieses Haus wird verschont",
+      "hinweis": "An den Häusern mit dem Zeichen ging die zehnte Plage vorüber."
+    },
+    "rel3_kath_auszug_24": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Welches jüdische Fest erinnert an den Auszug aus Ägypten?",
+      "optionen": [
+        "Pessach",
+        "Chanukka",
+        "Ostern",
+        "Erntedank"
+      ],
+      "antwort": "Pessach",
+      "hinweis": "An Pessach feiern jüdische Familien bis heute die Befreiung."
+    },
+    "rel3_kath_auszug_25": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Was geschah am Schilfmeer?",
+      "optionen": [
+        "Das Wasser gefror",
+        "Das Meer verschwand für immer",
+        "Ein großes Schiff kam",
+        "Das Wasser teilte sich"
+      ],
+      "antwort": "Das Wasser teilte sich",
+      "hinweis": "Die Israeliten konnten hindurchgehen und waren frei."
+    },
+    "rel3_kath_auszug_26": {
+      "themenfeld": "rel_kath_auszug_k3",
+      "klasse": 3,
+      "konfession": "katholisch",
+      "frage": "Welche Reihenfolge stimmt?",
+      "optionen": [
+        "Dornbusch, Flucht, Auszug, Plagen",
+        "Plagen, Flucht, Dornbusch, Auszug",
+        "Flucht, Dornbusch, Plagen, Auszug",
+        "Auszug, Plagen, Flucht, Dornbusch"
+      ],
+      "antwort": "Flucht, Dornbusch, Plagen, Auszug",
+      "hinweis": "Moses floh nach Midian, hörte Gott am Dornbusch und ging dann zum Pharao."
+    },
+    "rel3_ev_auszug_01": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Warum versteckte Moses' Mutter ihr Baby in einem Körbchen am Nil?",
+      "optionen": [
+        "Um mit ihm zu spielen",
+        "Um es zu waschen",
+        "Um Fische zu fangen",
+        "Um es vor dem Pharao zu schützen"
+      ],
+      "antwort": "Um es vor dem Pharao zu schützen",
+      "hinweis": "Der Pharao wollte den neugeborenen Jungen der Israeliten etwas antun."
+    },
+    "rel3_ev_auszug_02": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Wie lebten die Israeliten in Ägypten, als Moses groß wurde?",
+      "optionen": [
+        "Als Könige",
+        "Als Seefahrer",
+        "Als Sklaven",
+        "Als Gäste im Palast"
+      ],
+      "antwort": "Als Sklaven",
+      "hinweis": "Sie mussten für den Pharao sehr hart arbeiten."
+    },
+    "rel3_ev_auszug_03": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Was mussten die Israeliten für den Pharao tun?",
+      "optionen": [
+        "Schiffe steuern",
+        "Städte bauen",
+        "Bücher schreiben",
+        "Löwen zähmen"
+      ],
+      "antwort": "Städte bauen",
+      "hinweis": "In der Bibel heißen zwei dieser Städte Pitom und Ramses."
+    },
+    "rel3_ev_auszug_04": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Was sah Moses auf der Baustelle?",
+      "optionen": [
+        "Ein Aufseher schlug einen Israeliten",
+        "Ein Haus stürzte ein",
+        "Der Pharao half beim Bauen",
+        "Kinder spielten im Sand"
+      ],
+      "antwort": "Ein Aufseher schlug einen Israeliten",
+      "hinweis": "Moses wurde sehr wütend über das Unrecht."
+    },
+    "rel3_ev_auszug_05": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Warum floh Moses aus Ägypten?",
+      "optionen": [
+        "Er hatte sich verlaufen",
+        "Er wollte ans Meer",
+        "Er hatte keine Lust auf Schule",
+        "Er hatte einen Aufseher erschlagen"
+      ],
+      "antwort": "Er hatte einen Aufseher erschlagen",
+      "hinweis": "Moses hatte etwas Schlimmes getan und bekam große Angst."
+    },
+    "rel3_ev_auszug_06": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "In welches Land floh Moses?",
+      "optionen": [
+        "Rom",
+        "Griechenland",
+        "Midian",
+        "Babylon"
+      ],
+      "antwort": "Midian",
+      "hinweis": "Midian war für Moses ein fremdes Land."
+    },
+    "rel3_ev_auszug_07": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Wer nahm Moses in Midian auf?",
+      "optionen": [
+        "Der König David",
+        "Der Priester Jitro",
+        "Der Hirte Abel",
+        "Der Pharao"
+      ],
+      "antwort": "Der Priester Jitro",
+      "hinweis": "Moses fand bei Jitro und seinen Töchtern Zuflucht."
+    },
+    "rel3_ev_auszug_08": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Welches Wort passt zu Moses auf der Flucht?",
+      "optionen": [
+        "Verzweifelt",
+        "Fröhlich",
+        "Begeistert",
+        "Gelangweilt"
+      ],
+      "antwort": "Verzweifelt",
+      "hinweis": "Moses war allein und wusste nicht, wie es weitergeht."
+    },
+    "rel3_ev_auszug_09": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Was war an dem Dornbusch so besonders?",
+      "optionen": [
+        "Er war aus Gold",
+        "Er konnte laufen",
+        "Er wuchs im Wasser",
+        "Er brannte, aber er verbrannte nicht"
+      ],
+      "antwort": "Er brannte, aber er verbrannte nicht",
+      "hinweis": "Moses wunderte sich und ging näher heran."
+    },
+    "rel3_ev_auszug_10": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Was sollte Moses am brennenden Dornbusch ausziehen?",
+      "optionen": [
+        "Seinen Mantel",
+        "Seinen Hut",
+        "Seine Schuhe",
+        "Seinen Gürtel"
+      ],
+      "antwort": "Seine Schuhe",
+      "hinweis": "Gott sagte: Der Ort, auf dem du stehst, ist heiliger Boden."
+    },
+    "rel3_ev_auszug_11": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Was sollte Moses vom Pharao fordern?",
+      "optionen": [
+        "Gib mir deine Krone!",
+        "Lass mein Volk ziehen!",
+        "Baue uns einen Palast!",
+        "Schenke mir Gold!"
+      ],
+      "antwort": "Lass mein Volk ziehen!",
+      "hinweis": "Moses sollte die Israeliten in die Freiheit führen."
+    },
+    "rel3_ev_auszug_12": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Wie reagierte Moses zuerst auf Gottes Auftrag?",
+      "optionen": [
+        "Er zweifelte an sich",
+        "Er lachte laut",
+        "Er lief sofort los",
+        "Er schlief ein"
+      ],
+      "antwort": "Er zweifelte an sich",
+      "hinweis": "Moses fragte: Wer bin ich, dass ich zum Pharao gehen soll?"
+    },
+    "rel3_ev_auszug_13": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Was versprach Gott Moses am Dornbusch?",
+      "optionen": [
+        "Du wirst Pharao",
+        "Du wirst reich",
+        "Du musst nie mehr arbeiten",
+        "Ich bin bei dir"
+      ],
+      "antwort": "Ich bin bei dir",
+      "hinweis": "Gott machte Moses Mut. Moses musste den Weg nicht allein gehen."
+    },
+    "rel3_ev_auszug_14": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Wie viele Plagen kamen laut Bibel über Ägypten?",
+      "optionen": [
+        "Drei",
+        "Sieben",
+        "Zehn",
+        "Zwölf"
+      ],
+      "antwort": "Zehn",
+      "hinweis": "Es waren zehn Plagen. Auch die Gebote sind zehn."
+    },
+    "rel3_ev_auszug_15": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Warum kamen die Plagen über Ägypten?",
+      "optionen": [
+        "Die Israeliten wollten bleiben",
+        "Der Pharao ließ das Volk nicht gehen",
+        "Moses wollte König werden",
+        "Der Nil war zu klein"
+      ],
+      "antwort": "Der Pharao ließ das Volk nicht gehen",
+      "hinweis": "Die Plagen sollten den Pharao umstimmen."
+    },
+    "rel3_ev_auszug_16": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Was geschah bei der ersten Plage mit dem Wasser im Nil?",
+      "optionen": [
+        "Es wurde zu Blut",
+        "Es wurde zu Eis",
+        "Es wurde zu Milch",
+        "Es wurde zu Sand"
+      ],
+      "antwort": "Es wurde zu Blut",
+      "hinweis": "Niemand konnte das Wasser mehr trinken."
+    },
+    "rel3_ev_auszug_17": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Welche Tiere kamen bei einer Plage aus dem Nil und hüpften überall herum?",
+      "optionen": [
+        "Hasen",
+        "Heuschrecken",
+        "Mäuse",
+        "Frösche"
+      ],
+      "antwort": "Frösche",
+      "hinweis": "Die Frösche kamen sogar in die Häuser."
+    },
+    "rel3_ev_auszug_18": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Welche Tiere fraßen bei einer Plage alle Pflanzen auf?",
+      "optionen": [
+        "Frösche",
+        "Stechmücken",
+        "Heuschrecken",
+        "Kamele"
+      ],
+      "antwort": "Heuschrecken",
+      "hinweis": "Ein großer Schwarm Heuschrecken fraß die Felder leer."
+    },
+    "rel3_ev_auszug_19": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Was gehört NICHT zu den zehn Plagen?",
+      "optionen": [
+        "Hagel",
+        "Ein Erdbeben",
+        "Finsternis",
+        "Stechmücken"
+      ],
+      "antwort": "Ein Erdbeben",
+      "hinweis": "Hagel, Finsternis und Stechmücken gehören zu den zehn Plagen."
+    },
+    "rel3_ev_auszug_20": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Was passierte bei der Plage Finsternis?",
+      "optionen": [
+        "Es war drei Tage lang dunkel",
+        "Es regnete drei Tage lang",
+        "Alle Lampen gingen an",
+        "Es wurde sehr heiß"
+      ],
+      "antwort": "Es war drei Tage lang dunkel",
+      "hinweis": "Finsternis ist ein anderes Wort für tiefe Dunkelheit."
+    },
+    "rel3_ev_auszug_21": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Nach welcher Plage ließ der Pharao die Israeliten ziehen?",
+      "optionen": [
+        "Nach der ersten",
+        "Nach der dritten",
+        "Nach der siebten",
+        "Nach der zehnten"
+      ],
+      "antwort": "Nach der zehnten",
+      "hinweis": "Bei der zehnten Plage starb auch der älteste Sohn des Pharaos."
+    },
+    "rel3_ev_auszug_22": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Womit bestrichen die Israeliten ihre Türpfosten?",
+      "optionen": [
+        "Mit roter Farbe",
+        "Mit Honig",
+        "Mit dem Blut eines Lammes",
+        "Mit Schlamm vom Nil"
+      ],
+      "antwort": "Mit dem Blut eines Lammes",
+      "hinweis": "Das Zeichen an der Tür sollte die Familien schützen."
+    },
+    "rel3_ev_auszug_23": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Was bedeutete das Zeichen an den Türen der Israeliten?",
+      "optionen": [
+        "Hier wohnt der Pharao",
+        "Dieses Haus wird verschont",
+        "Hier gibt es Brot",
+        "Dieses Haus ist leer"
+      ],
+      "antwort": "Dieses Haus wird verschont",
+      "hinweis": "An den Häusern mit dem Zeichen ging die zehnte Plage vorüber."
+    },
+    "rel3_ev_auszug_24": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Welches jüdische Fest erinnert an den Auszug aus Ägypten?",
+      "optionen": [
+        "Pessach",
+        "Chanukka",
+        "Ostern",
+        "Erntedank"
+      ],
+      "antwort": "Pessach",
+      "hinweis": "An Pessach feiern jüdische Familien bis heute die Befreiung."
+    },
+    "rel3_ev_auszug_25": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Was geschah am Schilfmeer?",
+      "optionen": [
+        "Das Wasser gefror",
+        "Das Meer verschwand für immer",
+        "Ein großes Schiff kam",
+        "Das Wasser teilte sich"
+      ],
+      "antwort": "Das Wasser teilte sich",
+      "hinweis": "Die Israeliten konnten hindurchgehen und waren frei."
+    },
+    "rel3_ev_auszug_26": {
+      "themenfeld": "rel_ev_auszug_k3",
+      "klasse": 3,
+      "konfession": "evangelisch",
+      "frage": "Welche Reihenfolge stimmt?",
+      "optionen": [
+        "Dornbusch, Flucht, Auszug, Plagen",
+        "Plagen, Flucht, Dornbusch, Auszug",
+        "Flucht, Dornbusch, Plagen, Auszug",
+        "Auszug, Plagen, Flucht, Dornbusch"
+      ],
+      "antwort": "Flucht, Dornbusch, Plagen, Auszug",
+      "hinweis": "Moses floh nach Midian, hörte Gott am Dornbusch und ging dann zum Pharao."
+    }
+  }
+}
